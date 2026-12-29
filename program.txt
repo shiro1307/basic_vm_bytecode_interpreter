@@ -1,0 +1,9 @@
+READ
+READ
+SUB
+JMPEQ0 L1
+PRINT "not equal"
+HALT
+L1:
+PRINT "is equal"
+HALT
