@@ -1,4 +1,6 @@
 # Basic VM Bytecode Interpreter
+<img width="640" height="360" alt="folk" src="https://github.com/user-attachments/assets/5395cd09-37ef-4ae9-878d-0a5443da2f64" />
+
 
 A compact Python stack-based VM, two-pass assembler, and bytecode interpreter.
 
